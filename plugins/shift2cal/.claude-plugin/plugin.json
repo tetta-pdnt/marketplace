@@ -1,0 +1,7 @@
+{
+  "name": "shift2cal",
+  "description": "シフト表の画像からGoogleカレンダーに予定を追加するプラグイン。Claudeが画像を読み取り、シフト情報を抽出してカレンダーに登録します。",
+  "author": {
+    "name": "tetta"
+  }
+}

@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Credentials
+credentials.json
+token.json
+
+# OS
+*.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+*.log
+
+.claude/

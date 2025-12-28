@@ -1,0 +1,14 @@
+{
+  "name": "plugins-tetta-pdnt",
+  "description": "Claude Code用のプラグインコレクション",
+  "owner": {
+    "name": "tetta-pdnt"
+  },
+  "plugins": [
+    {
+      "name": "shift2cal",
+      "description": "シフト表の画像からGoogleカレンダーに予定を追加",
+      "source": "./plugins/shift2cal"
+    }
+  ]
+}
